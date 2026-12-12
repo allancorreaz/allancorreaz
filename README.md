@@ -30,7 +30,7 @@ Nos projetos pessoais, aprofundo minha prática com autenticação, integração
 
 <!-- PROJECTS:START -->
 
-**[Gestão Platform](https://github.com/allancorreaz/gestao-plataform-public)**
+**[Gario ERP](https://github.com/allancorreaz/gestao-plataform-public)**
 
 ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardápio digital, WhatsApp automático, estoque com WMS, financeiro, DRE e notas fiscais. Cobrança recorrente no Asaas. React, TypeScript, PostgreSQL com RLS e Supabase; 83 testes. Repositório vitrine com documentação completa.
 
@@ -123,6 +123,7 @@ Curso em Video HTML5
 
 ## Projetos web em que participei
 
+- [Gario ERP](https://gestao-plataform.pages.dev/)
 - [Neuraw](https://www.neuraw.com.br)
 - [Casa Sol Project](https://www.casasolproject.com)
 - [Florida Pool Plastering](https://www.floridapoolplastering.com)
