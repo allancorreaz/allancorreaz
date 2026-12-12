@@ -30,7 +30,7 @@ Nos projetos pessoais, aprofundo minha prática com autenticação, integração
 
 <!-- PROJECTS:START -->
 
-**[Gario ERP](https://github.com/allancorreaz/gestao-plataform-public)**
+**[Gestão Platform](https://github.com/allancorreaz/gestao-plataform-public)**
 
 ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardápio digital, WhatsApp automático, estoque com WMS, financeiro, DRE e notas fiscais. Cobrança recorrente no Asaas. React, TypeScript, PostgreSQL com RLS e Supabase; 83 testes. Repositório vitrine com documentação completa.
 
