@@ -73,6 +73,10 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[nexo inteligencia investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
+
+Plataforma nacional de inteligência investigativa baseada em dados públicos, evidências e análise de relacionamentos.
+
 **[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
 Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
