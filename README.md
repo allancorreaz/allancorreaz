@@ -36,7 +36,7 @@ ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardá
 
 **[Gario](https://github.com/allancorreaz/Gario-garantias)**
 
-Sistema interno em produção para gestão de garantias: lê planilhas do Google Drive em modo somente leitura e entrega indicadores, alertas, histórico de mudanças e acesso por loja. React, TypeScript, Node.js, SQLite e Docker; o repositório traz a documentação completa.
+Gario — gestão de garantias a partir das planilhas, com prazos, alertas e histórico. Documentação e imagens; código privado.
 
 **[Sants Company](https://github.com/allancorreaz/santscompany)** · HTML
 
