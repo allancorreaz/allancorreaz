@@ -73,6 +73,10 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
+
+Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
+
 **[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
 Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
