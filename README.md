@@ -1,13 +1,10 @@
 # Allan de Melo Correa
 
-**Desenvolvedor Web | React, Next.js, Python e SQL**
+**Desenvolvedor Full Stack | Analista de TI e ERP**
 
-Sou formado em Análise e Desenvolvimento de Sistemas e atuo no desenvolvimento de sites, aplicações web e soluções para processos de negócio.
+Formado em Análise e Desenvolvimento de Sistemas. Atuo como prestador na **Finder Soluções em TI** (suporte, infraestrutura, sistemas e automações) e desenvolvo produtos próprios, como o **Gario ERP** e o **Gario Garantias**, pela CTRL+3.
 
-Minha experiência reúne projetos para clientes, interfaces responsivas, APIs e bancos de dados. Também trabalho com SQL Server, tratamento e migração de dados e melhorias em sistemas empresariais, conectando desenvolvimento às necessidades de quem utiliza as aplicações.
-
-Nos projetos pessoais, aprofundo minha prática com autenticação, integração entre front-end e back-end, testes e execução local de modelos de IA.
-
+Minha experiência junta desenvolvimento web, implantação e suporte de ERP (Bimer e Fx Sistemas), SQL Server e Firebird, automações com n8n e tratamento e migração de dados. Gosto de conectar o código ao processo real de quem usa o sistema: menos retrabalho, mais automação do repetitivo.
 
 [Portfólio](https://contatoallancorrea.com.br/) · [LinkedIn](https://www.linkedin.com/in/allandemelocorrea-45875016a) · [E-mail](mailto:demelocorrea1@outlook.com)
 
@@ -17,12 +14,13 @@ Nos projetos pessoais, aprofundo minha prática com autenticação, integração
 
 | Área | Tecnologias |
 | --- | --- |
-| Front-end | JavaScript JSX, TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap e shadcn/ui |
+| Front-end | JavaScript, TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap e shadcn/ui |
 | Back-end | Python, Django, Flask, FastAPI, PHP, PL/pgSQL e Supabase (Edge Functions) |
-| Dados e persistência | PostgreSQL (RLS), SQL Server, MySQL, SQLite, Cloudflare D1, Prisma, SQLAlchemy e Drizzle ORM |
-| Sites e e-commerce | Shopify, Liquid, WordPress e Elementor Pro |
-| Ferramentas e publicação | Git, GitHub, Docker, Vercel e Cloudflare Workers |
-| IA e Automações | N8N, Integração de modelos por API, entre outros |
+| Dados e persistência | PostgreSQL (RLS), SQL Server, Firebird, MySQL, SQLite, Cloudflare D1, Prisma, SQLAlchemy e Drizzle ORM |
+| ERP e negócio | Implantação e suporte de ERP, fiscal brasileiro, automações com n8n, Grafana |
+| Sites e e-commerce | HTML/CSS/JS puro, Shopify, Liquid, WordPress e Elementor Pro |
+| Ferramentas e publicação | Git, GitHub, Docker, Vercel e Cloudflare Pages/Workers |
+| IA e automações | n8n, integração de modelos por API e execução local com Ollama |
 
 ---
 
@@ -30,11 +28,18 @@ Nos projetos pessoais, aprofundo minha prática com autenticação, integração
 
 <!-- PROJECTS:START -->
 
-**[Gestão Platform](https://github.com/allancorreaz/gestao-plataform-public)**
+**[Finder Soluções em TI — Site Institucional](https://github.com/allancorreaz/finder-tecnologia-site-public)**
 
-ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardápio digital, WhatsApp automático, estoque com WMS, financeiro, DRE e notas fiscais. Cobrança recorrente no Asaas. React, TypeScript, PostgreSQL com RLS e Supabase; 83 testes. Repositório vitrine com documentação completa.
+Novo site multipágina da Finder Soluções em TI, onde atuo como prestador: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: o repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.
 
-**[Gario](https://github.com/allancorreaz/Gario-garantias)**
+![Site da Finder Soluções em TI](docs/img/finder-home.png)
+
+
+**[Gario ERP](https://github.com/allancorreaz/gestao-plataform-public)**
+
+ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br
+
+**[Gario Garantias](https://github.com/allancorreaz/Gario-garantias)**
 
 Gario — gestão de garantias a partir das planilhas, com prazos, alertas e histórico. Documentação e imagens; código privado.
 
@@ -131,7 +136,7 @@ Curso em Video HTML5
 
 ## Projetos web em que participei
 
-- [Gario ERP](https://gestao-plataform.pages.dev/)
+- [Gario ERP](https://garioerp.ctrl3.com.br)
 - [Neuraw](https://www.neuraw.com.br)
 - [Casa Sol Project](https://www.casasolproject.com)
 - [Florida Pool Plastering](https://www.floridapoolplastering.com)
@@ -144,49 +149,20 @@ Curso em Video HTML5
 
 [![Contribuições, commits elegíveis e sequências de atividade](./profile/activity.svg)](https://github.com/allancorreaz?tab=overview)
 
-
 ---
 
 ## Contato
 
 <div align="center">
 
+<a href="https://contatoallancorrea.com.br" target="_blank">
+  <img src="https://img.shields.io/badge/-Portf%C3%B3lio-111827?style=for-the-badge" alt="Portfólio"/>
+</a>
 <a href="https://www.linkedin.com/in/allandemelocorrea-45875016a" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
-<br/>
-
-<a href="https://instagram.com/allancorreaz_" target="_blank">
-  <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://discord.gg/correaoq" target="_blank">
-  <img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
 <a href="mailto:demelocorrea1@outlook.com">
-  <img src="https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="E-mail"/>
 </a>
 
 </div>
-
----
-
-<div align="center">
-  <a href="https://github.com/allancorreaz?tab=repositories&sort=stargazers">
-    <img
-      alt="Total de estrelas"
-      title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/allancorreaz?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-    />
-  </a>
-  <a href="https://github.com/allancorreaz?tab=followers">
-    <img
-      alt="Seguidores"
-      title="Me siga no GitHub"
-      src="https://custom-icon-badges.demolab.com/github/followers/allancorreaz?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-    />
-  </a>
-</div>
-
