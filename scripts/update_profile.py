@@ -14,14 +14,15 @@ OWNER = os.environ.get('PROFILE_OWNER', 'allancorreaz')
 TOKEN = os.environ.get('GH_TOKEN', '')
 START, END = '<!-- PROJECTS:START -->', '<!-- PROJECTS:END -->'
 KNOWN = {
- 'gestao-plataform-public': ('Gestão Platform', 'ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardápio digital, WhatsApp automático, estoque com WMS, financeiro, DRE e notas fiscais. Cobrança recorrente no Asaas. React, TypeScript, PostgreSQL com RLS e Supabase; 83 testes. Repositório vitrine com documentação completa.'),
+ 'gestao-plataform-public': ('Gario ERP', 'ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br'),
+ 'finder-tecnologia-site-public': ('Finder Soluções em TI — Site Institucional', 'Novo site multipágina da Finder Soluções em TI: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.'),
  'Nexora-AI': ('Nexora AI', 'Assistente local em desenvolvimento com Next.js, FastAPI e Ollama. Chat com histórico no navegador, respostas em Markdown, prévia de documentos e testes de API; recuperação documental com RAG planejada.'),
  'Gestao-de-Implantacao': ('Centro de Controle da Implantação', 'Portal de acompanhamento de implantação de ERP, com tarefas, tickets, pendências, perfis de acesso, auditoria e exportação de relatórios.'),
  'AprovadosQuestoes': ('Aprovados Questões', 'Plataforma de estudos com filtros, simulados, cronômetro, autenticação e biblioteca de materiais públicos, integrada ao Cloudflare D1.'),
  'registro-operacional': ('Registro Operacional', 'Aplicação para operações portuárias com continuidade entre turnos, cálculo de indicadores, persistência de dados e relatórios em PDF.'),
  'apriscourbano': ('Aprisco Urbano', 'Site institucional com área administrativa para conteúdo, usuários, permissões e auditoria.'),
  'vendas-e-estoque': ('Controle de Vendas e Estoque', 'Aplicação com Next.js, TypeScript e Prisma para cadastro de produtos e clientes, registro de vendas e atualização de estoque.'),
- 'Gario-garantias': ('Gario', 'Sistema interno em produção para gestão de garantias: lê planilhas do Google Drive em modo somente leitura e entrega indicadores, alertas, histórico de mudanças e acesso por loja. React, TypeScript, Node.js, SQLite e Docker; o repositório traz a documentação completa.'),
+ 'Gario-garantias': ('Gario Garantias', 'Sistema interno em produção para gestão de garantias: lê planilhas do Google Drive em modo somente leitura e entrega indicadores, alertas, histórico de mudanças e acesso por loja. React, TypeScript, Node.js, SQLite e Docker; o repositório traz a documentação completa.'),
  'ValidadorXml': ('Validador de XML', 'Ferramenta em TypeScript para validar arquivos XML.'),
  'santscompany': ('Sants Company', 'Site institucional com portfólio, blog e formulário integrado à API Resend, com validação no servidor e mecanismos anti-spam.'),
  'financeiro-app': ('Financeiro App', 'Back-end em desenvolvimento com FastAPI e integração à Pluggy para sincronização financeira via Open Finance e webhooks.'),
@@ -31,10 +32,12 @@ KNOWN = {
  'FWS-BarberShopService': ('FWS BarberShop Service — Em desenvolvimento', 'Projeto de barbearia em desenvolvimento. Documentação técnica em preparação.'),
 }
 # Projetos que aparecem abertos, nesta ordem (no máximo 11); os demais ficam em "Outros projetos e estudos".
-FEATURED = ['gestao-plataform-public', 'Gario-garantias', 'santscompany', 'Portif-lio', 'neuraw', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
+FEATURED = ['finder-tecnologia-site-public', 'gestao-plataform-public', 'Gario-garantias', 'santscompany', 'Portif-lio', 'neuraw', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
 MAX_DESTAQUES = 11
 # Usa sempre a descrição de KNOWN (ignora a descrição curta do GitHub).
-PREFER_KNOWN = {'gestao-plataform-public'}
+PREFER_KNOWN = {'gestao-plataform-public', 'finder-tecnologia-site-public', 'Gario-garantias'}
+# Foto exibida no card do projeto no README do perfil.
+IMAGENS = {'finder-tecnologia-site-public': 'docs/img/finder-home.png'}
 # Projetos sem repositório público (trabalhos para clientes), exibidos com link para o site.
 EXTERNOS = {
  'neuraw': {'title': 'Neuraw', 'url': 'https://www.neuraw.com.br', 'language': 'Shopify · Liquid', 'description': 'Participação no desenvolvimento e na personalização de uma loja de suplementos na Shopify, com Liquid, HTML, CSS e JavaScript.'},
@@ -91,7 +94,8 @@ def card(repo):
     url = repo['html_url']
     state = ' · Arquivado' if repo.get('archived') else ''
     language = (' · ' + repo['language']) if repo.get('language') else ''
-    return f'''**[{title}]({url})**{language}{state}\n\n{html.escape(description(repo))}\n'''
+    foto = f"\n\n![{title}]({IMAGENS[name]})" if name in IMAGENS else ''
+    return f'''**[{title}]({url})**{language}{state}\n\n{html.escape(description(repo))}{foto}\n'''
 
 def external_card(item):
     return f'''**[{item['title']}]({item['url']})** · {item['language']}\n\n{html.escape(item['description'])}\n'''
