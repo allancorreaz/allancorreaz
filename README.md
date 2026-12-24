@@ -28,18 +28,11 @@ Minha experiência junta desenvolvimento web, implantação e suporte de ERP (Bi
 
 <!-- PROJECTS:START -->
 
-**[Finder Soluções em TI — Site Institucional](https://github.com/allancorreaz/finder-tecnologia-site-public)**
+**[Gestão Platform](https://github.com/allancorreaz/gestao-plataform-public)**
 
-Novo site multipágina da Finder Soluções em TI, onde atuo como prestador: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: o repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.
+ERP por assinatura para o comércio de bairro: caixa, pedidos com agenda, cardápio digital, WhatsApp automático, estoque com WMS, financeiro, DRE e notas fiscais. Cobrança recorrente no Asaas. React, TypeScript, PostgreSQL com RLS e Supabase; 83 testes. Repositório vitrine com documentação completa.
 
-![Site da Finder Soluções em TI](docs/img/finder-home.png)
-
-
-**[Gario ERP](https://github.com/allancorreaz/gestao-plataform-public)**
-
-ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br
-
-**[Gario Garantias](https://github.com/allancorreaz/Gario-garantias)**
+**[Gario](https://github.com/allancorreaz/Gario-garantias)**
 
 Gario — gestão de garantias a partir das planilhas, com prazos, alertas e histórico. Documentação e imagens; código privado.
 
