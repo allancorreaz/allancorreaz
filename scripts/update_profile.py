@@ -14,6 +14,7 @@ OWNER = os.environ.get('PROFILE_OWNER', 'allancorreaz')
 TOKEN = os.environ.get('GH_TOKEN', '')
 START, END = '<!-- PROJECTS:START -->', '<!-- PROJECTS:END -->'
 KNOWN = {
+ 'nexo-inteligencia-investigativa': ('NEXO — Inteligência Investigativa', 'Plataforma que coleta dados públicos oficiais do Brasil, preserva evidências com SHA-256 e gera alertas para revisão humana. 43.975 evidências de 15 fontes, 25.673 entidades e 65 alertas. Django, SQLite, GitHub Actions e Render, sem banco hospedado.'),
  'gestao-plataform-public': ('Gario ERP', 'ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br'),
  'finder-tecnologia-site-public': ('Finder Soluções em TI — Site Institucional', 'Novo site multipágina da Finder Soluções em TI: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.'),
  'Nexora-AI': ('Nexora AI', 'Assistente local em desenvolvimento com Next.js, FastAPI e Ollama. Chat com histórico no navegador, respostas em Markdown, prévia de documentos e testes de API; recuperação documental com RAG planejada.'),
@@ -32,12 +33,12 @@ KNOWN = {
  'FWS-BarberShopService': ('FWS BarberShop Service — Em desenvolvimento', 'Projeto de barbearia em desenvolvimento. Documentação técnica em preparação.'),
 }
 # Projetos que aparecem abertos, nesta ordem (no máximo 11); os demais ficam em "Outros projetos e estudos".
-FEATURED = ['finder-tecnologia-site-public', 'gestao-plataform-public', 'Gario-garantias', 'santscompany', 'Portif-lio', 'neuraw', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
-MAX_DESTAQUES = 11
+FEATURED = ['nexo-inteligencia-investigativa', 'finder-tecnologia-site-public', 'gestao-plataform-public', 'Gario-garantias', 'santscompany', 'Portif-lio', 'neuraw', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
+MAX_DESTAQUES = 12
 # Usa sempre a descrição de KNOWN (ignora a descrição curta do GitHub).
-PREFER_KNOWN = {'gestao-plataform-public', 'finder-tecnologia-site-public', 'Gario-garantias'}
+PREFER_KNOWN = {'nexo-inteligencia-investigativa', 'gestao-plataform-public', 'finder-tecnologia-site-public', 'Gario-garantias'}
 # Foto exibida no card do projeto no README do perfil.
-IMAGENS = {'finder-tecnologia-site-public': 'docs/img/finder-home.png'}
+IMAGENS = {'nexo-inteligencia-investigativa': 'docs/img/nexo-visao-geral.png', 'finder-tecnologia-site-public': 'docs/img/finder-home.png'}
 # Projetos sem repositório público (trabalhos para clientes), exibidos com link para o site.
 EXTERNOS = {
  'neuraw': {'title': 'Neuraw', 'url': 'https://www.neuraw.com.br', 'language': 'Shopify · Liquid', 'description': 'Participação no desenvolvimento e na personalização de uma loja de suplementos na Shopify, com Liquid, HTML, CSS e JavaScript.'},
