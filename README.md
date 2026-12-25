@@ -28,6 +28,12 @@ Minha experiência junta desenvolvimento web, implantação e suporte de ERP (Bi
 
 <!-- PROJECTS:START -->
 
+**[NEXO — Inteligência Investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
+
+Plataforma que coleta dados públicos oficiais do Brasil, preserva evidências com SHA-256 e gera alertas para revisão humana. 43.975 evidências de 15 fontes, 25.673 entidades e 65 alertas. Django, SQLite, GitHub Actions e Render, sem banco hospedado.
+
+![NEXO — Inteligência Investigativa](docs/img/nexo-visao-geral.png)
+
 **[Finder Soluções em TI — Site Institucional](https://github.com/allancorreaz/finder-tecnologia-site-public)**
 
 Novo site multipágina da Finder Soluções em TI: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.
@@ -76,10 +82,6 @@ sistema de controle de vendas e estoque
 
 <details>
 <summary>Outros projetos e estudos</summary>
-
-**[nexo inteligencia investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
-
-Plataforma nacional de inteligência investigativa baseada em dados públicos, evidências e análise de relacionamentos.
 
 **[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
 
