@@ -28,6 +28,12 @@ Minha experiência junta desenvolvimento web, implantação e suporte de ERP (Bi
 
 <!-- PROJECTS:START -->
 
+**[Finder Soluções em TI — Site Institucional](https://github.com/allancorreaz/finder-tecnologia-site-public)**
+
+Novo site multipágina da Finder Soluções em TI: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.
+
+![Finder Soluções em TI — Site Institucional](docs/img/finder-home.png)
+
 **[Gario ERP](https://github.com/allancorreaz/gestao-plataform-public)**
 
 ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br
@@ -71,6 +77,10 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[nexo inteligencia investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
+
+Plataforma nacional de inteligência investigativa baseada em dados públicos, evidências e análise de relacionamentos.
+
 **[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
 
 Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
@@ -78,10 +88,6 @@ Case prático — extração de tabela de preços em PDF para planilha revisáve
 **[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
 Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
-
-**[nexo inteligencia investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
-
-Plataforma nacional de inteligência investigativa baseada em dados públicos, evidências e análise de relacionamentos.
 
 **[personal fit](https://github.com/allancorreaz/personal-fit)** · TypeScript
 
