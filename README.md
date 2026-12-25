@@ -87,17 +87,21 @@ sistema de controle de vendas e estoque
 
 Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
 
-**[personal fit](https://github.com/allancorreaz/personal-fit)** · TypeScript
+**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
-SaaS para personal trainers: alunos, fichas de treino, registro de treino pelo aluno, avaliação física com fotos, anamnese e cobranças com Pix automático (Mercado Pago de cada personal).
+Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+
+**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)**
+
+Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
+
+**[Nexora AI public](https://github.com/allancorreaz/Nexora-AI-public)**
+
+Vitrine da Nexora AI: assistente local que responde com base em documentos.
 
 **[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
 
 Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
-
-**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
-
-Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
 
 **[personalLP](https://github.com/allancorreaz/personalLP)** · HTML
 
