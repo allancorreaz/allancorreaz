@@ -83,21 +83,33 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
-**[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
+**[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
 
-Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
+Projetos comerciais em que participei. Este repositório é uma apresentação: não contém o código dos clientes.
+
+**[relatorio ti vitrine](https://github.com/allancorreaz/relatorio-ti-vitrine)**
+
+Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pronto.
+
+**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
+
+Vitrine do projeto. O código é privado.
+
+**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
+
+Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
 
 **[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
 Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
 
+**[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
+
+Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
+
 **[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
 
 Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
-
-**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)**
-
-Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
 
 **[Nexora AI public](https://github.com/allancorreaz/Nexora-AI-public)**
 
