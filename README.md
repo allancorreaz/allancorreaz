@@ -83,37 +83,37 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
-**[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
-
-Projetos comerciais em que participei. Este repositório é uma apresentação: não contém o código dos clientes.
-
-**[relatorio ti vitrine](https://github.com/allancorreaz/relatorio-ti-vitrine)**
-
-Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pronto.
-
-**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
-
-Vitrine do projeto. O código é privado.
-
 **[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
 
 Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
 
-**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
+**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · HTML
 
-Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+controle financeiro pessoal, testes
 
 **[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
 
 Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
 
-**[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
+**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
-Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
+Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+
+**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
+
+Vitrine do projeto. O código é privado.
 
 **[Nexora AI public](https://github.com/allancorreaz/Nexora-AI-public)**
 
 Vitrine da Nexora AI: assistente local que responde com base em documentos.
+
+**[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
+
+Projetos comerciais em que participei. Este repositório é uma apresentação: não contém o código dos clientes.
+
+**[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
+
+Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
 
 **[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
 
@@ -130,10 +130,6 @@ Landing page completa para personal trainers, feita em HTML, CSS e JavaScript pu
 **[FWS BarberShop Service — Em desenvolvimento](https://github.com/allancorreaz/FWS-BarberShopService)** · TypeScript
 
 Saas pra barberarias.
-
-**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · Python
-
-controle financeiro pessoal, testes
 
 **[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · JavaScript
 
