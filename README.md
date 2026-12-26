@@ -56,7 +56,7 @@ Site para Agência de marketing e programação.
 
 Participação no desenvolvimento e na personalização de uma loja de suplementos na Shopify, com Liquid, HTML, CSS e JavaScript.
 
-**[Validador de XML](https://github.com/allancorreaz/ValidadorXml)** · TypeScript
+**[Validador de XML](https://github.com/allancorreaz/ValidadorXml)** · Python
 
 Ferramenta em TypeScript para validar arquivos XML.
 
@@ -90,6 +90,10 @@ Ferramenta de análise de documentos que seria útil conta prompts injetados de 
 **[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
 Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+
+**[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
+
+Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
 
 **[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)**
 
