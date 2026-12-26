@@ -83,6 +83,10 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
+
+Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+
 **[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
 
 Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
@@ -94,10 +98,6 @@ controle financeiro pessoal, testes
 **[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
 
 Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
-
-**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
-
-Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
 
 **[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
 
