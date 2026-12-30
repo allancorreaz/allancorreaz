@@ -48,13 +48,21 @@ ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal 
 
 Sistema interno em produção para gestão de garantias: lê planilhas do Google Drive em modo somente leitura e entrega indicadores, alertas, histórico de mudanças e acesso por loja. React, TypeScript, Node.js, SQLite e Docker; o repositório traz a documentação completa.
 
-**[Sants Company](https://github.com/allancorreaz/santscompany)** · HTML
+**[FSW Barber](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
-Site para Agência de marketing e programação.
+Plataforma multiempresa de agendamento para barbearias: busca por proximidade, agenda por barbeiro, planos por assinatura, estoque de insumos e venda de produtos. Next.js, TypeScript, Prisma e PostgreSQL; integração de pagamento com Asaas em validação.
 
 **[Neuraw](https://www.neuraw.com.br)** · Shopify · Liquid
 
 Participação no desenvolvimento e na personalização de uma loja de suplementos na Shopify, com Liquid, HTML, CSS e JavaScript.
+
+**[Nexora AI](https://github.com/allancorreaz/Nexora-AI-public)**
+
+Assistente local que responde com base em documentos e cita a fonte. Next.js, FastAPI, SQLite (FTS5) e Ollama; importa documentos em lote, aplica as permissões antes da busca e avisa quando não há fonte, em vez de inventar uma resposta.
+
+**[Sants Company](https://github.com/allancorreaz/santscompany)** · HTML
+
+Site para Agência de marketing e programação.
 
 **[Validador de XML](https://github.com/allancorreaz/ValidadorXml)** · Python
 
@@ -83,9 +91,9 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
-**[FSW Barber — Em desenvolvimento](https://github.com/allancorreaz/fsw-barber)** · TypeScript
+**[FWS BarberShop Service](https://github.com/allancorreaz/FWS-BarberShopService)** · TypeScript
 
-Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.
+Saas pra barberarias.
 
 **[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
 
@@ -102,10 +110,6 @@ Ferramenta de análise de documentos que seria útil conta prompts injetados de 
 **[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
 
 Vitrine do projeto. O código é privado.
-
-**[Nexora AI public](https://github.com/allancorreaz/Nexora-AI-public)**
-
-Vitrine da Nexora AI: assistente local que responde com base em documentos.
 
 **[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
 
@@ -126,10 +130,6 @@ Landing page simples e direta para personal trainers, feita em HTML e CSS puros:
 **[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
 
 Landing page completa para personal trainers, feita em HTML, CSS e JavaScript puros: sem framework, sem build e sem dependências. Abre direto no navegador e publica em qualquer hospedagem estática, como a Vercel.
-
-**[FWS BarberShop Service — Em desenvolvimento](https://github.com/allancorreaz/FWS-BarberShopService)** · TypeScript
-
-Saas pra barberarias.
 
 **[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · JavaScript
 
