@@ -99,6 +99,10 @@ Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e co
 
 controle financeiro pessoal, testes
 
+**[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
+
+Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
+
 **[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · HTML
 
 adjustable calendar for shift workers
@@ -114,10 +118,6 @@ Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pro
 **[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
 
 Status: em desenvolvimento. Vitrine do projeto. O código é privado.
-
-**[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
-
-Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
 
 **[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
 
