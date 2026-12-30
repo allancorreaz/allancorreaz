@@ -91,45 +91,45 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
-**[FWS BarberShop Service](https://github.com/allancorreaz/FWS-BarberShopService)** · TypeScript
-
-Saas pra barberarias.
-
-**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
-
-Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
-
-**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · HTML
-
-controle financeiro pessoal, testes
-
-**[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
-
-Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
-
-**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
-
-Vitrine do projeto. O código é privado.
-
 **[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
 
 Projetos comerciais em que participei. Este repositório é uma apresentação: não contém o código dos clientes.
+
+**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
+
+Status: em desenvolvimento. Vitrine do projeto. O código é privado.
 
 **[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
 
 Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
 
-**[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
+**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
 
-Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
+Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
+
+**[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
+
+Landing page completa para personal trainers, feita em HTML, CSS e JavaScript puros: sem framework, sem build e sem dependências. Abre direto no navegador e publica em qualquer hospedagem estática, como a Vercel.
 
 **[personalLP](https://github.com/allancorreaz/personalLP)** · HTML
 
 Landing page simples e direta para personal trainers, feita em HTML e CSS puros: sem framework, sem build, sem JavaScript e sem dependências. Abre direto no navegador e publica em qualquer hospedagem estática, como a Vercel, que usamos como exemplo pra esse repositório.
 
-**[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
+**[DocsShield](https://github.com/allancorreaz/DocsShield)** · Python
 
-Landing page completa para personal trainers, feita em HTML, CSS e JavaScript puros: sem framework, sem build e sem dependências. Abre direto no navegador e publica em qualquer hospedagem estática, como a Vercel.
+Ferramenta de análise de documentos que seria útil conta prompts injetados de forma invisível nesses documentos.
+
+**[FWS BarberShop Service](https://github.com/allancorreaz/FWS-BarberShopService)** · TypeScript
+
+Saas pra barberarias.
+
+**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · HTML
+
+controle financeiro pessoal, testes
+
+**[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
+
+Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
 
 **[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · JavaScript
 
