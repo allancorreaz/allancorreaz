@@ -17,7 +17,8 @@ KNOWN = {
  'nexo-inteligencia-investigativa': ('NEXO — Inteligência Investigativa', 'Plataforma que coleta dados públicos oficiais do Brasil, preserva evidências com SHA-256 e gera alertas para revisão humana. 43.975 evidências de 15 fontes, 25.673 entidades e 65 alertas. Django, SQLite, GitHub Actions e Render, sem banco hospedado.'),
  'gestao-plataform-public': ('Gario ERP', 'ERP para o comércio: caixa, pedidos, estoque com WMS, financeiro, DRE e fiscal (NF-e, NFC-e e NFS-e). React, TypeScript, PostgreSQL com RLS e Supabase. Em desenvolvimento/homologação; repositório vitrine com documentação completa. Contato: contato@ctrl3.com.br'),
  'finder-tecnologia-site-public': ('Finder Soluções em TI — Site Institucional', 'Novo site multipágina da Finder Soluções em TI: home, serviços com exemplos práticos, sobre, blog de TI e cibersegurança e contato. HTML, CSS e JavaScript puros, zero dependências, SEO completo e cabeçalhos de segurança. Em desenvolvimento, aguardando aprovação interna: repositório público é a vitrine (documentação, fotos e arquitetura) e o código completo fica em repositório privado.'),
- 'Nexora-AI': ('Nexora AI', 'Assistente local em desenvolvimento com Next.js, FastAPI e Ollama. Chat com histórico no navegador, respostas em Markdown, prévia de documentos e testes de API; recuperação documental com RAG planejada.'),
+ 'Nexora-AI': ('Nexora AI', 'Assistente local com Next.js, FastAPI e Ollama. Chat com histórico no navegador, respostas em Markdown, prévia de documentos e testes de API; recuperação documental com RAG planejada.'),
+ 'Nexora-AI-public': ('Nexora AI', 'Assistente local que responde com base em documentos e cita a fonte. Next.js, FastAPI, SQLite (FTS5) e Ollama; importa documentos em lote, aplica as permissões antes da busca e avisa quando não há fonte, em vez de inventar uma resposta.'),
  'Gestao-de-Implantacao': ('Centro de Controle da Implantação', 'Portal de acompanhamento de implantação de ERP, com tarefas, tickets, pendências, perfis de acesso, auditoria e exportação de relatórios.'),
  'AprovadosQuestoes': ('Aprovados Questões', 'Plataforma de estudos com filtros, simulados, cronômetro, autenticação e biblioteca de materiais públicos, integrada ao Cloudflare D1.'),
  'registro-operacional': ('Registro Operacional', 'Aplicação para operações portuárias com continuidade entre turnos, cálculo de indicadores, persistência de dados e relatórios em PDF.'),
@@ -29,14 +30,14 @@ KNOWN = {
  'financeiro-app': ('Financeiro App', 'Back-end em desenvolvimento com FastAPI e integração à Pluggy para sincronização financeira via Open Finance e webhooks.'),
  'barbershop-management-system': ('Gestão de Barbearia', 'Aplicação Django com gestão de clientes, serviços, atendimentos, estoque e movimentações de caixa.'),
  'Portif-lio': ('Portfólio pessoal', 'Apresentação profissional e seleção de projetos de desenvolvimento web.'),
- 'fsw-barber': ('FSW Barber — Em desenvolvimento', 'Projeto de estudo em desenvolvimento para uma aplicação de barbearia com Next.js e Prisma.'),
- 'FWS-BarberShopService': ('FWS BarberShop Service — Em desenvolvimento', 'Projeto de barbearia em desenvolvimento. Documentação técnica em preparação.'),
+ 'fsw-barber': ('FSW Barber', 'Plataforma multiempresa de agendamento para barbearias: busca por proximidade, agenda por barbeiro, planos por assinatura, estoque de insumos e venda de produtos. Next.js, TypeScript, Prisma e PostgreSQL; integração de pagamento com Asaas em validação.'),
+ 'FWS-BarberShopService': ('FWS BarberShop Service', 'SaaS para barbearias. Documentação técnica em preparação.'),
 }
-# Projetos que aparecem abertos, nesta ordem (no máximo 11); os demais ficam em "Outros projetos e estudos".
-FEATURED = ['nexo-inteligencia-investigativa', 'finder-tecnologia-site-public', 'gestao-plataform-public', 'Gario-garantias', 'santscompany', 'Portif-lio', 'neuraw', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
-MAX_DESTAQUES = 12
+# Projetos que aparecem abertos, nesta ordem (no máximo 14); os demais ficam em "Outros projetos e estudos".
+FEATURED = ['nexo-inteligencia-investigativa', 'finder-tecnologia-site-public', 'gestao-plataform-public', 'Gario-garantias', 'fsw-barber', 'neuraw', 'Nexora-AI-public', 'santscompany', 'Portif-lio', 'ValidadorXml', 'Gestao-de-Implantacao', 'AprovadosQuestoes', 'registro-operacional', 'apriscourbano', 'vendas-e-estoque']
+MAX_DESTAQUES = 14
 # Usa sempre a descrição de KNOWN (ignora a descrição curta do GitHub).
-PREFER_KNOWN = {'nexo-inteligencia-investigativa', 'gestao-plataform-public', 'finder-tecnologia-site-public', 'Gario-garantias'}
+PREFER_KNOWN = {'nexo-inteligencia-investigativa', 'gestao-plataform-public', 'finder-tecnologia-site-public', 'Gario-garantias', 'fsw-barber', 'Nexora-AI-public'}
 # Foto exibida no card do projeto no README do perfil.
 IMAGENS = {'nexo-inteligencia-investigativa': 'docs/img/nexo-visao-geral.png', 'finder-tecnologia-site-public': 'docs/img/finder-home.png'}
 # Projetos sem repositório público (trabalhos para clientes), exibidos com link para o site.
