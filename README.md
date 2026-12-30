@@ -91,9 +91,25 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
+
+Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
+
+**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · Python
+
+controle financeiro pessoal, testes
+
+**[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · HTML
+
+adjustable calendar for shift workers
+
 **[sites clientes vitrine](https://github.com/allancorreaz/sites-clientes-vitrine)**
 
 Projetos comerciais em que participei. Este repositório é uma apresentação: não contém o código dos clientes.
+
+**[relatorio ti vitrine](https://github.com/allancorreaz/relatorio-ti-vitrine)**
+
+Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pronto.
 
 **[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
 
@@ -102,10 +118,6 @@ Status: em desenvolvimento. Vitrine do projeto. O código é privado.
 **[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
 
 Prazo3 - controle de prazos e processos para escritórios de advocacia (vitrine pública)
-
-**[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
-
-Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
 
 **[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
 
@@ -123,17 +135,9 @@ Ferramenta de análise de documentos que seria útil conta prompts injetados de 
 
 Saas pra barberarias.
 
-**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · HTML
-
-controle financeiro pessoal, testes
-
 **[novo ambiente case ia automacao](https://github.com/allancorreaz/novo-ambiente-case-ia-automacao)** · Python
 
 Case prático — extração de tabela de preços em PDF para planilha revisável, com OCR e conferência humana
-
-**[calendar2x2](https://github.com/allancorreaz/calendar2x2)** · JavaScript
-
-adjustable calendar for shift workers
 
 **[tic tac toe](https://github.com/allancorreaz/tic-tac-toe)** · JavaScript
 
