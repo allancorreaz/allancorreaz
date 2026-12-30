@@ -30,7 +30,7 @@ Minha experiência junta desenvolvimento web, implantação e suporte de ERP (Bi
 
 **[NEXO — Inteligência Investigativa](https://github.com/allancorreaz/nexo-inteligencia-investigativa)** · Python
 
-Plataforma que coleta dados públicos oficiais do Brasil, preserva evidências com SHA-256 e gera alertas para revisão humana. 43.975 evidências de 15 fontes, 25.673 entidades e 65 alertas. Django, SQLite, GitHub Actions e Render, sem banco hospedado.
+Plataforma que coleta dados públicos oficiais do Brasil, preserva evidências com SHA-256 e gera alertas para revisão humana. 43.975 evidências de 15 fontes, 25.673 entidades e 65 alertas. Django, SQLite, GitHub Actions e Render, sem banco hospedado. Em desenvolvimento.
 
 ![NEXO — Inteligência Investigativa](docs/img/nexo-visao-geral.png)
 
@@ -50,7 +50,7 @@ Sistema interno em produção para gestão de garantias: lê planilhas do Google
 
 **[FSW Barber](https://github.com/allancorreaz/fsw-barber)** · TypeScript
 
-Plataforma multiempresa de agendamento para barbearias: busca por proximidade, agenda por barbeiro, planos por assinatura, estoque de insumos e venda de produtos. Next.js, TypeScript, Prisma e PostgreSQL; integração de pagamento com Asaas em validação.
+Plataforma multiempresa de agendamento para barbearias: busca por proximidade, agenda por barbeiro, planos por assinatura, estoque de insumos e venda de produtos. Next.js, TypeScript, Prisma e PostgreSQL; integração de pagamento com Asaas em validação. Em desenvolvimento.
 
 **[Neuraw](https://www.neuraw.com.br)** · Shopify · Liquid
 
@@ -58,7 +58,7 @@ Participação no desenvolvimento e na personalização de uma loja de suplement
 
 **[Nexora AI](https://github.com/allancorreaz/Nexora-AI-public)**
 
-Assistente local que responde com base em documentos e cita a fonte. Next.js, FastAPI, SQLite (FTS5) e Ollama; importa documentos em lote, aplica as permissões antes da busca e avisa quando não há fonte, em vez de inventar uma resposta.
+Assistente local que responde com base em documentos e cita a fonte. Next.js, FastAPI, SQLite (FTS5) e Ollama; importa documentos em lote, aplica as permissões antes da busca e avisa quando não há fonte, em vez de inventar uma resposta. Em desenvolvimento.
 
 **[Sants Company](https://github.com/allancorreaz/santscompany)** · HTML
 
