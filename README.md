@@ -91,13 +91,21 @@ sistema de controle de vendas e estoque
 <details>
 <summary>Outros projetos e estudos</summary>
 
+**[lavagestao public](https://github.com/allancorreaz/lavagestao-public)** · HTML
+
+LavaGestão — apresentação pública do sistema de gestão de lava-jato
+
+**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · JavaScript
+
+controle financeiro pessoal, testes
+
 **[personal fit vitrine](https://github.com/allancorreaz/personal-fit-vitrine)** · JavaScript
 
 Personal Fit — SaaS para personal trainers: alunos, treinos, avaliações e cobrança automática por Pix e cartão. Vitrine do projeto.
 
-**[Financeiro App](https://github.com/allancorreaz/financeiro-app)** · Python
+**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
 
-controle financeiro pessoal, testes
+Projeto de uso pessoal e privado. Sem vitrine pública, sem link do app em produção e sem capturas de tela neste repositório.
 
 **[prazo3 vitrine](https://github.com/allancorreaz/prazo3-vitrine)**
 
@@ -114,10 +122,6 @@ Projetos comerciais em que participei. Este repositório é uma apresentação: 
 **[relatorio ti vitrine](https://github.com/allancorreaz/relatorio-ti-vitrine)**
 
 Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pronto.
-
-**[prontuario pessoal public](https://github.com/allancorreaz/prontuario-pessoal-public)**
-
-Status: em desenvolvimento. Vitrine do projeto. O código é privado.
 
 **[personalLP2](https://github.com/allancorreaz/personalLP2)** · HTML
 
